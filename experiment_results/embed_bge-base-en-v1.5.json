@@ -1,0 +1,83 @@
+{
+  "config": "embed:bge-base-en-v1.5",
+  "total_samples": 31,
+  "avg_context_recall": 0.8709677419354839,
+  "avg_context_precision": 0.7064516129032259,
+  "avg_answer_relevancy": 0.6806451612903226,
+  "avg_faithfulness": 0.8870967741935484,
+  "avg_response_time_s": 19.421162413012595,
+  "per_category": {
+    "biomarker": {
+      "n": 3,
+      "context_recall": 1.0,
+      "context_precision": 0.9333333333333332,
+      "answer_relevancy": 0.8333333333333334,
+      "faithfulness": 0.9666666666666667,
+      "response_time_s": 23.619242747624714
+    },
+    "comparison": {
+      "n": 2,
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.7,
+      "faithfulness": 0.65,
+      "response_time_s": 19.638744950294495
+    },
+    "complex": {
+      "n": 2,
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.55,
+      "faithfulness": 0.8,
+      "response_time_s": 12.251291036605835
+    },
+    "drug": {
+      "n": 4,
+      "context_recall": 1.0,
+      "context_precision": 0.9,
+      "answer_relevancy": 0.875,
+      "faithfulness": 0.825,
+      "response_time_s": 15.481444537639618
+    },
+    "eligibility": {
+      "n": 4,
+      "context_recall": 1.0,
+      "context_precision": 0.8500000000000001,
+      "answer_relevancy": 0.8,
+      "faithfulness": 0.975,
+      "response_time_s": 17.035448968410492
+    },
+    "exploratory": {
+      "n": 6,
+      "context_recall": 1.0,
+      "context_precision": 0.85,
+      "answer_relevancy": 0.85,
+      "faithfulness": 0.8666666666666667,
+      "response_time_s": 27.165697654088337
+    },
+    "factual": {
+      "n": 4,
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "answer_relevancy": 0.125,
+      "faithfulness": 0.875,
+      "response_time_s": 20.3110790848732
+    },
+    "negative": {
+      "n": 3,
+      "context_recall": 1.0,
+      "context_precision": 0.5333333333333333,
+      "answer_relevancy": 0.5,
+      "faithfulness": 0.9333333333333332,
+      "response_time_s": 18.3923712571462
+    },
+    "status": {
+      "n": 3,
+      "context_recall": 1.0,
+      "context_precision": 0.7333333333333334,
+      "answer_relevancy": 0.7666666666666666,
+      "faithfulness": 1.0,
+      "response_time_s": 12.645014842351278
+    }
+  }
+}

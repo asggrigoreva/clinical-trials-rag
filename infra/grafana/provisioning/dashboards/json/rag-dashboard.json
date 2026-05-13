@@ -1,0 +1,84 @@
+{
+  "title": "Clinical Trials RAG",
+  "uid": "clinical-trials-rag",
+  "timezone": "browser",
+  "refresh": "10s",
+  "time": { "from": "now-1h", "to": "now" },
+  "panels": [
+    {
+      "title": "Total Requests",
+      "type": "stat",
+      "id": 1,
+      "gridPos": {"h": 4, "w": 6, "x": 0, "y": 0},
+      "targets": [{"expr": "sum(rag_requests_total)", "refId": "A"}],
+      "datasource": "Prometheus"
+    },
+    {
+      "title": "Errors",
+      "type": "stat",
+      "id": 2,
+      "gridPos": {"h": 4, "w": 6, "x": 6, "y": 0},
+      "targets": [{"expr": "sum(rag_errors_total)", "refId": "A"}],
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"color": {"mode": "fixed", "fixedColor": "red"}}}
+    },
+    {
+      "title": "Avg Response Time (5m)",
+      "type": "stat",
+      "id": 3,
+      "gridPos": {"h": 4, "w": 6, "x": 12, "y": 0},
+      "targets": [{"expr": "rate(rag_request_duration_seconds_sum{type=\"ask\"}[5m]) / rate(rag_request_duration_seconds_count{type=\"ask\"}[5m])", "refId": "A"}],
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "s"}}
+    },
+    {
+      "title": "Avg Retrieval Score (5m)",
+      "type": "stat",
+      "id": 4,
+      "gridPos": {"h": 4, "w": 6, "x": 18, "y": 0},
+      "targets": [{"expr": "rate(rag_retrieval_top_score_sum[5m]) / rate(rag_retrieval_top_score_count[5m])", "refId": "A"}],
+      "datasource": "Prometheus"
+    },
+    {
+      "title": "Request Rate",
+      "type": "timeseries",
+      "id": 5,
+      "gridPos": {"h": 8, "w": 12, "x": 0, "y": 4},
+      "targets": [{"expr": "rate(rag_requests_total[5m])", "legendFormat": "{{type}}", "refId": "A"}],
+      "datasource": "Prometheus"
+    },
+    {
+      "title": "Response Time Distribution",
+      "type": "timeseries",
+      "id": 6,
+      "gridPos": {"h": 8, "w": 12, "x": 12, "y": 4},
+      "targets": [
+        {"expr": "histogram_quantile(0.5, rate(rag_request_duration_seconds_bucket{type=\"ask\"}[5m]))", "legendFormat": "p50", "refId": "A"},
+        {"expr": "histogram_quantile(0.95, rate(rag_request_duration_seconds_bucket{type=\"ask\"}[5m]))", "legendFormat": "p95", "refId": "B"},
+        {"expr": "histogram_quantile(0.99, rate(rag_request_duration_seconds_bucket{type=\"ask\"}[5m]))", "legendFormat": "p99", "refId": "C"}
+      ],
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "s"}}
+    },
+    {
+      "title": "Answer Length Distribution",
+      "type": "timeseries",
+      "id": 7,
+      "gridPos": {"h": 8, "w": 12, "x": 0, "y": 12},
+      "targets": [
+        {"expr": "histogram_quantile(0.5, rate(rag_answer_length_chars_bucket[5m]))", "legendFormat": "p50", "refId": "A"},
+        {"expr": "histogram_quantile(0.95, rate(rag_answer_length_chars_bucket[5m]))", "legendFormat": "p95", "refId": "B"}
+      ],
+      "datasource": "Prometheus",
+      "fieldConfig": {"defaults": {"unit": "short"}}
+    },
+    {
+      "title": "Application Logs",
+      "type": "logs",
+      "id": 8,
+      "gridPos": {"h": 8, "w": 12, "x": 12, "y": 12},
+      "targets": [{"expr": "{app=\"clinical-trials-rag\"}", "refId": "A"}],
+      "datasource": "Loki"
+    }
+  ]
+}

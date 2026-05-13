@@ -1,0 +1,607 @@
+{
+  "total_samples": 31,
+  "avg_context_recall": 1.0,
+  "avg_context_precision": 0.6645161290322581,
+  "avg_answer_relevancy": 0.8161290322580645,
+  "avg_faithfulness": 0.8967741935483872,
+  "avg_response_time_s": 1.5302091490837835,
+  "samples": [
+    {
+      "question": "What is the status of trial NCT01854034?",
+      "ground_truth": "NCT01854034 is a completed Phase 2 study. It investigated the safety and efficacy of AUY922 (luminespib), an HSP90 inhibitor, in patients with advanced NSCLC harboring EGFR exon 20 insertion mutations who had not benefited from standard EGFR-directed therapy. The study was completed in March 2017.",
+      "generated_answer": "The status of trial NCT01854034 is COMPLETED. This trial, which is a Phase 2 study (NCT01854034), was completed in March 2017, as indicated in the provided context. It was an interventional study focusing on Non Small Cell Lung Cancer, with AUY922 as the intervention.",
+      "sources_nct_ids": [
+        "NCT05245630",
+        "NCT02894853",
+        "NCT01854034",
+        "NCT05154474",
+        "NCT00034879"
+      ],
+      "expected_nct_ids": [
+        "NCT01854034"
+      ],
+      "category": "factual",
+      "context_recall": 1.0,
+      "context_precision": 0.2,
+      "answer_relevancy": 0.8,
+      "faithfulness": 1.0,
+      "response_time_s": 2.986344337463379
+    },
+    {
+      "question": "What drug is being tested in trial NCT06225804?",
+      "ground_truth": "NCT06225804 is a Phase 1 trial currently recruiting patients. It tests ABSK112 in patients with non-small cell lung cancer who have documented EGFR in-frame exon 20 insertion mutations. The study assesses safety, tolerability, and pharmacokinetics. Inclusion criteria require ECOG performance status 0 or 1 and adequate organ function.",
+      "generated_answer": "The drug being tested in trial NCT06225804 is ABSK112. According to the context provided for NCT06225804, this is a Phase 1 study assessing the safety, tolerability, and pharmacokinetics of ABSK112 in patients with Non-Small Cell Lung Cancer.",
+      "sources_nct_ids": [
+        "NCT06380816",
+        "NCT06225804",
+        "NCT04381910",
+        "NCT03891615",
+        "NCT02894853"
+      ],
+      "expected_nct_ids": [
+        "NCT06225804"
+      ],
+      "category": "factual",
+      "context_recall": 1.0,
+      "context_precision": 0.2,
+      "answer_relevancy": 0.8,
+      "faithfulness": 1.0,
+      "response_time_s": 1.4304728507995605
+    },
+    {
+      "question": "What is the phase and sponsor of trial NCT05364073?",
+      "ground_truth": "NCT05364073 is a Phase 1 interventional trial sponsored by ArriVent BioPharma, Inc. The trial is active but not recruiting. It focuses on patients with advanced or metastatic NSCLC with EGFR exon 20 insertion mutations, including cohorts of previously treated patients.",
+      "generated_answer": "The phase of trial NCT05364073 is PHASE1, and the sponsor is ArriVent BioPharma, Inc. This information is based on the details provided for NCT05364073 in the context.",
+      "sources_nct_ids": [
+        "NCT03042013",
+        "NCT00662324",
+        "NCT05364073",
+        "NCT01677780",
+        "NCT04461652"
+      ],
+      "expected_nct_ids": [
+        "NCT05364073"
+      ],
+      "category": "factual",
+      "context_recall": 1.0,
+      "context_precision": 0.1,
+      "answer_relevancy": 0.8,
+      "faithfulness": 1.0,
+      "response_time_s": 1.3581368923187256
+    },
+    {
+      "question": "Is trial NCT02321293 still recruiting?",
+      "ground_truth": "NCT02321293 has a status of unknown. It was a Phase 1 trial at the Lady Davis Institute involving EGFR mutation-positive NSCLC patients. The trial had a listed completion date of December 2016, suggesting it is likely no longer recruiting.",
+      "generated_answer": "According to the provided context for trial NCT02321293, the status is listed as \"UNKNOWN\". This means that the current recruitment status of the trial is not available. Therefore, I cannot confirm whether trial NCT02321293 is still recruiting or not. For the most up-to-date information, I recommend checking the official ClinicalTrials.gov website or contacting the trial sponsor, Lady Davis Institute, directly.",
+      "sources_nct_ids": [
+        "NCT01505400",
+        "NCT05769504",
+        "NCT05655494",
+        "NCT02321293",
+        "NCT00662324"
+      ],
+      "expected_nct_ids": [
+        "NCT02321293"
+      ],
+      "category": "factual",
+      "context_recall": 1.0,
+      "context_precision": 0.1,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "response_time_s": 1.2167139053344727
+    },
+    {
+      "question": "What Phase 3 immunotherapy trials exist for non-small cell lung cancer?",
+      "ground_truth": "The database contains Phase 3 trials for NSCLC that involve immunotherapy agents such as checkpoint inhibitors. The answer should list specific NCT IDs with their status, phase, and brief description of the immunotherapy approach being tested.",
+      "generated_answer": "Based on the provided context, there are a few Phase 3 trials related to non-small cell lung cancer (NSCLC) that involve immunotherapy. \n\n1. **NCT04564157**: This is a Phase 3 trial comparing adjuvant chemotherapy vs chemo-immunotherapy for stage IB-IIIA completely resected NSCLC patients. The trial is currently active but not recruiting.\n\n2. **NCT05096663**: This is a Phase 2/3 study testing the use of combination immunotherapy treatment (N-803 [ALT-803] plus pembrolizumab) against the usual treatment for advanced NSCLC. The trial is also active but not recruiting.\n\n3. **NCT03792074**: Although the status of this trial is unknown, it is listed as a Phase 3 trial. However, the context does not explicitly mention immunotherapy, but it does involve treatment for non-squamous cell NSCLC, which might include immunotherapy components as part of combination chemotherapy and maintenance treatment.\n\n4. **NCT00622349**: This completed Phase 3 trial compared three chemotherapy regimens in NSCLC. While it does not specifically focus on immunotherapy, it provides valuable information on treatment regimens for NSCLC.\n\nFor the most accurate and up-to-date information on these trials, including specific details about the immunotherapy components, I recommend checking the ClinicalTrials.gov database or contacting the trial sponsors directly.",
+      "sources_nct_ids": [
+        "NCT03792074",
+        "NCT04564157",
+        "NCT05096663",
+        "NCT00622349",
+        "NCT07146230"
+      ],
+      "expected_nct_ids": [],
+      "category": "exploratory",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.8,
+      "faithfulness": 0.8,
+      "response_time_s": 1.8730220794677734
+    },
+    {
+      "question": "Are there any recruiting trials for EGFR mutations in lung cancer?",
+      "ground_truth": "The database should contain recruiting trials targeting EGFR mutations in lung cancer. The answer should list specific NCT IDs of recruiting trials, mention the type of EGFR mutation being targeted (e.g., exon 20 insertion, sensitizing mutations), and describe the interventions being tested.",
+      "generated_answer": "Based on the provided context, there is one trial that is currently active but not recruiting participants, which is NCT07274761. This trial is focused on non-small cell lung cancer with EGFR Exon 20 Insertion Mutations and is using the intervention Sunvozertinib.\n\nUnfortunately, none of the trials listed in the context are currently recruiting participants. Trials NCT02661009, NCT01755923, and NCT04553887 have an unknown status, while NCT02770014 is terminated. \n\nIf you are looking for recruiting trials for EGFR mutations in lung cancer, I suggest refining your query or searching the clinical trials database for more up-to-date information. You may be able to find other trials that are currently recruiting participants.",
+      "sources_nct_ids": [
+        "NCT02661009",
+        "NCT07274761",
+        "NCT02770014",
+        "NCT01755923",
+        "NCT04553887"
+      ],
+      "expected_nct_ids": [],
+      "category": "exploratory",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.5,
+      "faithfulness": 0.8,
+      "response_time_s": 1.1137020587921143
+    },
+    {
+      "question": "What trials combine chemotherapy with immunotherapy for lung cancer?",
+      "ground_truth": "The database contains trials combining chemotherapy with immunotherapy for lung cancer. The answer should cite specific NCT IDs, mention the chemotherapy and immunotherapy agents used (e.g., pembrolizumab, atezolizumab with platinum-based chemo), and indicate the trial phase and status.",
+      "generated_answer": "Based on the provided context, there are a few trials that combine chemotherapy with immunotherapy for lung cancer. \n\nOne such trial is NCT04564157, a Phase 3 trial that compares adjuvant chemotherapy to chemo-immunotherapy for stage IB-IIIA completely resected non-small cell lung cancer (NSCLC) patients. \n\nAdditionally, the context mentions that the CASPIAN and IMpower 133 trials (not directly listed with NCT IDs in the provided context) have established chemoimmunotherapy as a standard modality for extensive-stage small-cell lung cancer, as referenced in NCT06479473, a Phase 1/2 trial. \n\nIt's also worth noting that NCT03130764, although withdrawn, discussed the concept of combining chemotherapy with immunotherapy in the context of resectable lung cancer.\n\nFor more specific and detailed information, I recommend checking the clinical trials database for the most up-to-date information on these and other relevant trials.",
+      "sources_nct_ids": [
+        "NCT04564157",
+        "NCT03130764",
+        "NCT06479473",
+        "NCT00309972",
+        "NCT00003235"
+      ],
+      "expected_nct_ids": [],
+      "category": "exploratory",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.8,
+      "faithfulness": 0.8,
+      "response_time_s": 1.233191967010498
+    },
+    {
+      "question": "Which completed trials studied targeted therapy for lung cancer?",
+      "ground_truth": "The database contains completed trials that studied targeted therapy for lung cancer. The answer should list specific completed trials with their NCT IDs, mention the targeted agents tested (e.g., EGFR TKIs, ALK inhibitors), and describe the patient populations.",
+      "generated_answer": "Based on the provided context, there isn't enough information to accurately identify completed trials that studied targeted therapy for lung cancer. \n\nAlthough NCT07287904 (Source 3) mentions an evaluation for lung cancer patients receiving targeted therapy, its status is NOT_YET_RECRUITING, indicating it has not started recruiting participants yet, and its completion status is unknown. \n\nNCT01415739 (Source 2) is WITHDRAWN, but it focuses on studying proteins in tumor samples from patients with non-small cell lung cancer, not specifically on targeted therapy.\n\nNCT03368820 (Source 1) has an UNKNOWN status and does not provide information on the type of therapy being studied.\n\nNCT06974370 (Source 4) and NCT03130764 (Source 5) mention targeted therapy, but NCT06974370 is NOT_YET_RECRUITING, and NCT03130764 is WITHDRAWN. Neither of these trials has a completed status.\n\nTo find completed trials studying targeted therapy for lung cancer, I suggest refining your query to search for trials with a COMPLETED status and targeting the specific intervention of interest (targeted therapy) on ClinicalTrials.gov.",
+      "sources_nct_ids": [
+        "NCT03368820",
+        "NCT01415739",
+        "NCT07287904",
+        "NCT06974370",
+        "NCT03130764"
+      ],
+      "expected_nct_ids": [],
+      "category": "exploratory",
+      "context_recall": 1.0,
+      "context_precision": 0.6,
+      "answer_relevancy": 0.5,
+      "faithfulness": 1.0,
+      "response_time_s": 1.4634931087493896
+    },
+    {
+      "question": "What trials are studying radiation therapy combined with other treatments?",
+      "ground_truth": "The database contains trials investigating radiation therapy in combination with other modalities. The answer should cite specific NCT IDs, describe the radiation technique (e.g., SBRT, whole-brain RT), and mention the combination partner (chemotherapy, immunotherapy).",
+      "generated_answer": "Based on the provided context, several trials are studying radiation therapy combined with other treatments. \n\nFor example, NCT00193921 (Phase 2) is a randomized trial that combines external beam radiation with concurrent Vinorelbine and Cisplatin. \n\nNCT03693014 (Phase 2) explores the use of Stereotactic Body Radiation Therapy (SBRT) in combination with checkpoint inhibitors, which are already approved by the FDA for the treatment of the disease being studied.\n\nAdditionally, NCT03075072, although the phase is not specified, mentions comparing two forms of radiation treatment, which might imply a combination with other treatments, but the details are not provided in the context.\n\nIt's also worth noting that NCT01402089 (Phase 4) mentions radiotherapy in combination with systemic anticancer treatment, but it focuses on comparing two drugs (sunitinib and erlotinib) rather than the radiation therapy itself.\n\nThese trials (NCT00193921, NCT03693014, and possibly NCT03075072) are directly related to studying radiation therapy combined with other treatments. If you're looking for more specific information or details about other trials, I suggest refining your query.",
+      "sources_nct_ids": [
+        "NCT03075072",
+        "NCT04575831",
+        "NCT00193921",
+        "NCT03693014",
+        "NCT01402089"
+      ],
+      "expected_nct_ids": [],
+      "category": "exploratory",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.9,
+      "faithfulness": 0.8,
+      "response_time_s": 1.483306884765625
+    },
+    {
+      "question": "Are there any trials for small cell lung cancer?",
+      "ground_truth": "The database contains trials for small cell lung cancer (SCLC). The answer should list specific NCT IDs, distinguish between limited-stage and extensive-stage SCLC trials, and describe the treatments being studied (e.g., chemotherapy regimens, immunotherapy combinations).",
+      "generated_answer": "Yes, there are trials for small cell lung cancer. According to the provided context, the following trials are related to small cell lung cancer:\n\n1. NCT00003364, a completed Phase 3 trial, which compared the effectiveness of radiation therapy given at different times along with combination chemotherapy in treating patients with limited stage small cell lung cancer.\n2. NCT00041015, a completed Phase 3 trial, which compared different chemotherapy regimens in treating patients who have extensive-stage small cell lung cancer.\n3. NCT05769504, an observational study that is not yet recruiting, aims to study patient experiences in small cell lung cancer clinical trials to identify influencing factors.\n\nThese trials (NCT00003364 and NCT00041015) focused on treating small cell lung cancer, while NCT05769504 examines the experiences of patients participating in small cell lung cancer clinical trials. If you're looking for more information or specific details about these trials, I can try to help with that.",
+      "sources_nct_ids": [
+        "NCT00003364",
+        "NCT02734524",
+        "NCT00041015",
+        "NCT05769504",
+        "NCT03429673"
+      ],
+      "expected_nct_ids": [],
+      "category": "exploratory",
+      "context_recall": 1.0,
+      "context_precision": 0.6,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "response_time_s": 1.2998631000518799
+    },
+    {
+      "question": "Can a 70-year-old patient participate in lung cancer clinical trials?",
+      "ground_truth": "Yes, many lung cancer trials accept patients aged 18 and older with no upper age limit. The answer should cite specific trials from the database that include age criteria, mention typical age ranges found in trials, and note that eligibility also depends on factors like ECOG performance status and organ function.",
+      "generated_answer": "Based on the provided context, a 70-year-old patient can participate in some lung cancer clinical trials. \n\nFor example, NCT06925295 (Status: RECRUITING, Phase: PHASE2) includes patients aged 18-80 years with a clinical diagnosis of lung cancer (NCT06925295). Similarly, NCT05722847 (Status: COMPLETED, Phase: N/A) and NCT05467748 (Status: RECRUITING, Phase: PHASE1, PHASE2) also have a minimum age eligibility of 18 years, with no upper age limit specified within the given context for the latter, and an implicit upper limit of at least 70 given the age of participants in other trials.\n\nHowever, NCT05937399 (Status: COMPLETED, Phase: NA) limits participation to individuals aged 50-80 years. \n\nIt's essential to review each trial's specific eligibility criteria, as they may vary. If you're interested in a specific trial, I recommend checking the full eligibility criteria for that trial, which can usually be found on ClinicalTrials.gov or by contacting the trial coordinator directly.",
+      "sources_nct_ids": [
+        "NCT06925295",
+        "NCT05937399",
+        "NCT05722847",
+        "NCT02423148",
+        "NCT05467748"
+      ],
+      "expected_nct_ids": [],
+      "category": "eligibility",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.8,
+      "faithfulness": 0.8,
+      "response_time_s": 1.3989219665527344
+    },
+    {
+      "question": "What are typical exclusion criteria for NSCLC trials?",
+      "ground_truth": "The answer should cite specific trials from the database and list actual exclusion criteria found in them. Common criteria include: prior treatment with the same drug class, active brain metastases, participation in other clinical trials, poor ECOG performance status, and impaired organ function. The answer should reference specific NCT IDs.",
+      "generated_answer": "Based on the provided context, typical exclusion criteria for Non-Small Cell Lung Cancer (NSCLC) trials often include:\n\n1. **Prior treatment for NSCLC**: Many trials exclude patients who have received prior surgery, radiotherapy, or systemic therapy for NSCLC, as seen in NCT05974007 and NCT00042315.\n2. **Participation in other clinical trials**: Trials often exclude patients who are currently enrolled in other interventional clinical trials or have received other study drugs within a certain timeframe, as mentioned in NCT02470468, NCT06221462, and NCT07190677.\n3. **Previous chemotherapy or immunotherapy**: Some trials exclude patients who have received prior chemotherapy or immunotherapy, such as NCT02470468, which excludes patients who have received prior chemotherapy for stage IV NSCLC, and NCT07190677, which excludes patients who have received previous treatment with nivolumab and/or ipilimumab.\n4. **Other malignancies**: Trials may exclude patients with other malignancies diagnosed within a certain timeframe, except for certain types of cancer, as seen in NCT06221462.\n5. **Performance status or organ function**: Some trials exclude patients with poor performance status or impaired organ function, such as NCT00042315, which excludes patients with a WHO performance status less than 2 or greater than 2, or with creatinine clearance less than or equal to 60 mL/min.\n\nIt's essential to note that exclusion criteria can vary widely between trials, and not all trials will have the same exclusion criteria. These examples are based on the provided context and may not be exhaustive. If you're looking for information on a specific trial, I recommend checking the trial's record on ClinicalTrials.gov, such as NCT05974007, NCT02470468, NCT00042315, NCT06221462, or NCT07190677, for the most accurate and up-to-date information.",
+      "sources_nct_ids": [
+        "NCT05974007",
+        "NCT02470468",
+        "NCT00042315",
+        "NCT06221462",
+        "NCT07190677"
+      ],
+      "expected_nct_ids": [],
+      "category": "eligibility",
+      "context_recall": 1.0,
+      "context_precision": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 0.9,
+      "response_time_s": 1.4977920055389404
+    },
+    {
+      "question": "What ECOG performance status is required for lung cancer trials?",
+      "ground_truth": "The answer should cite specific trials and their ECOG requirements. Most trials require ECOG 0 or 1. Some trials accept ECOG 0-2. The answer should mention specific NCT IDs and their corresponding ECOG criteria to support the claims.",
+      "generated_answer": "The required ECOG (Eastern Cooperative Oncology Group) performance status for lung cancer trials varies across different trials. \n\nFor some trials, such as NCT02299765, NCT05664971, and NCT07149363, an ECOG performance status of 0 or 1 is required. \n\nIn other trials, like NCT06436885 and NCT06954246, a slightly broader range is accepted, with an ECOG performance status of 0-1 (NCT07149363) or 0-2 (NCT06436885) being eligible.\n\nIt's essential to note that each trial has its specific eligibility criteria, and the required ECOG performance status may differ. If you're interested in a particular trial, it's best to check the specific inclusion and exclusion criteria for that trial, such as those listed for NCT02299765, NCT06436885, NCT05664971, NCT07149363, and NCT06954246.",
+      "sources_nct_ids": [
+        "NCT02299765",
+        "NCT06436885",
+        "NCT05664971",
+        "NCT07149363",
+        "NCT06954246"
+      ],
+      "expected_nct_ids": [],
+      "category": "eligibility",
+      "context_recall": 1.0,
+      "context_precision": 1.0,
+      "answer_relevancy": 0.9,
+      "faithfulness": 0.9,
+      "response_time_s": 1.2568590641021729
+    },
+    {
+      "question": "Are there lung cancer trials that accept patients with brain metastases?",
+      "ground_truth": "The answer should cite specific trials that either include or specifically target patients with brain metastases. Some trials accept patients with treated and stable brain metastases, while others are specifically designed for this population. The answer should list relevant NCT IDs and their conditions.",
+      "generated_answer": "Yes, there are lung cancer trials that accept patients with brain metastases. According to the provided context, several trials are specifically designed for patients with non-small cell lung cancer (NSCLC) and brain metastases. \n\nFor example, NCT00554775 (TERMINATED, Phase 2) studied whole-brain radiation therapy and erlotinib in patients with advanced NSCLC and brain metastases. NCT02085070 (COMPLETED, Phase 2) also included patients with brain metastases from NSCLC. Additionally, NCT06683703 (NOT_YET_RECRUITING, Phase 2) is focused on patients with NSCLC and brain metastases, exploring the efficacy of Utidelone combined with Bevacizumab.\n\nIt's worth noting that NCT00016211 (COMPLETED, Phase 3) is related to small cell lung cancer and brain metastases prevention, but it's not specifically for NSCLC patients with existing brain metastases.\n\nIf you're looking for ongoing or recruiting trials, I recommend checking the current status of NCT06683703 or searching for other trials on ClinicalTrials.gov, as the context provided might not be up-to-date or exhaustive.",
+      "sources_nct_ids": [
+        "NCT00554775",
+        "NCT02085070",
+        "NCT06683703",
+        "NCT00016211",
+        "NCT06683703"
+      ],
+      "expected_nct_ids": [],
+      "category": "eligibility",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.9,
+      "faithfulness": 0.9,
+      "response_time_s": 1.371720790863037
+    },
+    {
+      "question": "Tell me about pembrolizumab trials for lung cancer.",
+      "ground_truth": "The answer should list multiple trials involving pembrolizumab from the database with their NCT IDs, phases, and statuses. It should cover trials testing pembrolizumab as monotherapy and in combination with other agents. Pembrolizumab is an anti-PD-1 checkpoint inhibitor used in NSCLC.",
+      "generated_answer": "Pembrolizumab is being investigated in various clinical trials for the treatment of lung cancer. According to the provided context, there are several trials that have been completed or are currently recruiting participants.\n\nFor non-small cell lung cancer (NSCLC), a completed trial (NCT04076228) aimed to predict response to pembrolizumab treatment by investigating CD38 expressing cells and other immune populations. Another completed trial (NCT05226728) focused on the individualization of pembrolizumab administration based on pharmacokinetics in advanced NSCLC.\n\nAdditionally, a completed Phase 1 trial (NCT02575404) included patients with lung cancer who were indicated for pembrolizumab treatment. A recruiting trial (NCT04165798) is using an umbrella master protocol to investigate pembrolizumab in NSCLC, with a platform design that consists of a master screening study and additional substudies.\n\nA currently recruiting Phase 2 trial (NCT07264816) is exploring the efficacy and safety of combining pembrolizumab with BL-M07D1 in patients with locally advanced or metastatic HER2-overexpressing non-squamous NSCLC.\n\nThese trials (NCT04076228, NCT05226728, NCT02575404, NCT04165798, and NCT07264816) demonstrate the ongoing research efforts to improve the treatment of lung cancer with pembrolizumab. If you are looking for more specific information or trials, please refine your query, and I will do my best to provide a more detailed answer based on the available context.",
+      "sources_nct_ids": [
+        "NCT04076228",
+        "NCT05226728",
+        "NCT02575404",
+        "NCT04165798",
+        "NCT07264816"
+      ],
+      "expected_nct_ids": [],
+      "category": "drug",
+      "context_recall": 1.0,
+      "context_precision": 1.0,
+      "answer_relevancy": 0.9,
+      "faithfulness": 1.0,
+      "response_time_s": 1.7378361225128174
+    },
+    {
+      "question": "What EGFR inhibitors are being tested in clinical trials?",
+      "ground_truth": "The answer should list specific EGFR-targeted drugs found in the database trials, such as erlotinib, osimertinib, or novel agents. It should cite NCT IDs and describe which EGFR mutations are targeted (e.g., sensitizing mutations, T790M, exon 20 insertions).",
+      "generated_answer": "Based on the provided context, several EGFR inhibitors are being tested or have been tested in clinical trials. \n\nIn NCT05767866, patients with NSCLC and EGFR ex20ins mutation have previously received EGFR ex20ins inhibitors such as TAK-788, bociotinib, JNJ-61186372, DZD9008, vometinib, PLB1004, and AZD9291. \n\nIn NCT00654420, Erlotinib, a small molecule inhibitor of EGFR, is being tested. \n\nIn NCT03091491, an EGFR tyrosine kinase inhibitor is being tested, although the specific inhibitor is not mentioned.\n\nIt's also worth noting that NCT03392246 mentions EGFR tyrosine kinase inhibitors (EGFR TKIs) as a treatment for patients with NSCLC and an EGFR gene mutation, but it does not specify which particular inhibitors are being tested in that trial.\n\nNCT02666755 discusses the need for noninvasive techniques for tumor genotyping to identify the right patients for EGFR tyrosine kinase inhibitors treatment, but it does not mention specific inhibitors being tested.\n\nThese trials (NCT IDs: NCT05767866, NCT00654420, NCT03091491) provide information on specific EGFR inhibitors being tested in clinical trials. However, the context does not contain an exhaustive list of all EGFR inhibitors being tested. For more comprehensive information, further research or refinement of the query may be necessary.",
+      "sources_nct_ids": [
+        "NCT05767866",
+        "NCT00654420",
+        "NCT03392246",
+        "NCT02666755",
+        "NCT03091491"
+      ],
+      "expected_nct_ids": [],
+      "category": "drug",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.9,
+      "faithfulness": 1.0,
+      "response_time_s": 1.4929001331329346
+    },
+    {
+      "question": "Are there trials testing nivolumab for lung cancer?",
+      "ground_truth": "The answer should list trials from the database that test nivolumab in lung cancer, with NCT IDs, phases, and statuses. Nivolumab is an anti-PD-1 checkpoint inhibitor. Trials may test it as monotherapy, in combination with ipilimumab, or with chemotherapy.",
+      "generated_answer": "Yes, there are trials testing nivolumab for lung cancer. According to the provided context, several trials have been conducted or are currently recruiting participants to evaluate the safety and efficacy of nivolumab in patients with non-small cell lung cancer (NSCLC).\n\nFor example, NCT02066636 (Phase 3) is a completed trial that assessed the safety of nivolumab in patients with advanced or metastatic NSCLC who had progressed during or after receiving at least one prior chemotherapy regimen. Another completed trial, NCT02613507 (Phase 3), compared the efficacy of nivolumab to docetaxel in patients with previously treated advanced or metastatic NSCLC.\n\nAdditionally, NCT02869789 (Phase 4) is a completed trial that investigated the safety of nivolumab in combination with ipilimumab in patients with NSCLC. A Phase 2 trial, NCT03256136, also tested the effectiveness and safety of nivolumab in combination with standard chemotherapies or ipilimumab.\n\nCurrently, NCT07050043 (Phase 3) is recruiting participants to evaluate the superiority and safety of low-dose nivolumab combined with standard chemotherapy versus standard chemotherapy alone in patients with NSCLC.\n\nThese trials demonstrate the ongoing research and development of nivolumab as a potential treatment option for lung cancer, specifically NSCLC.",
+      "sources_nct_ids": [
+        "NCT02066636",
+        "NCT07050043",
+        "NCT02613507",
+        "NCT02869789",
+        "NCT03256136"
+      ],
+      "expected_nct_ids": [],
+      "category": "drug",
+      "context_recall": 1.0,
+      "context_precision": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 0.8,
+      "response_time_s": 1.504256010055542
+    },
+    {
+      "question": "What checkpoint inhibitors are being studied in NSCLC?",
+      "ground_truth": "The answer should list specific checkpoint inhibitors found in the database trials: PD-1 inhibitors (pembrolizumab, nivolumab), PD-L1 inhibitors (atezolizumab, durvalumab), and CTLA-4 inhibitors (ipilimumab). Each should be supported by specific NCT IDs from the database.",
+      "generated_answer": "Based on the provided context, several checkpoint inhibitors are being studied in Non-Small Cell Lung Cancer (NSCLC). These include:\n\n1. PD-1 inhibitors: \n   - Pembrolizumab (mentioned in NCT07035860 and NCT04998474)\n   - Nivolumab (mentioned in NCT07035860)\n   - Camrelizumab (mentioned in NCT07035860)\n   - Tislelizumab (mentioned in NCT07035860)\n   - Sintilimab (mentioned in NCT07035860)\n   - Serplulimab (mentioned in NCT07035860)\n   - Penpulimab (mentioned in NCT07035860)\n\n2. PD-L1 inhibitors: \n   - Durvalumab (mentioned in NCT07035860)\n   - Sugemalimab (mentioned in NCT07035860)\n   - Atezolizumab (mentioned in NCT07035860)\n   - Benmelstobart (mentioned in NCT07035860)\n   - Toripalimab (mentioned in NCT07035860)\n\n3. CTLA-4 inhibitor: \n   - Ipilimumab (mentioned in NCT06492421) is being studied in combination with PD-1 or PD-L1 inhibitors.\n\nThese checkpoint inhibitors are being investigated in various clinical trials, including NCT07035860, NCT03696212, NCT06492421, and NCT04998474, for the treatment of NSCLC. Additionally, NCT04875585 mentions the use of immune-checkpoint-inhibitors, but does not specify which ones.",
+      "sources_nct_ids": [
+        "NCT07035860",
+        "NCT03696212",
+        "NCT06492421",
+        "NCT04998474",
+        "NCT04875585"
+      ],
+      "expected_nct_ids": [],
+      "category": "drug",
+      "context_recall": 1.0,
+      "context_precision": 0.9,
+      "answer_relevancy": 0.9,
+      "faithfulness": 0.9,
+      "response_time_s": 1.3722009658813477
+    },
+    {
+      "question": "What biomarkers are being studied in lung cancer clinical trials?",
+      "ground_truth": "The answer should cite trials from the database that mention specific biomarkers: EGFR mutations, ALK rearrangements, PD-L1 expression, KRAS mutations, or other genomic markers. Each biomarker mentioned should be supported by a specific NCT ID from the database.",
+      "generated_answer": "Based on the provided context, several biomarkers are being studied in lung cancer clinical trials. These include:\n\n1. Molecular biomarkers such as EGFR, KRAS, ALK, PD-L1, and MSI, which are being investigated for their prognostic and predictive value in lung cancer patients (NCT ID: NCT03136523).\n2. Blood proteomic biomarkers, although none have yet shown sufficient predictive power (NCT ID: NCT03499678).\n3. Methylation changes in peripheral blood mononuclear cells (PBMC) and circulating tumor DNA, which are being developed and tested as non-invasive biomarkers (NCT ID: NCT03499678).\n4. Novel molecular, immune, and clinical biomarkers, including those related to proteomics, metabolomics, genomics, and immune repertoire characterization, which are being identified and validated to improve lung cancer screening and risk prediction (NCT ID: NCT05902559).\n\nAdditionally, the completed trial NCT ID: NCT00899028 (also mentioned in NCT ID: NCT00899028, which appears to be a duplicate entry) investigated various biomarkers using tissue samples from patients with lung cancer and healthy participants, employing techniques such as comparative genomic hybridization, fluorescence in situ hybridization, gene expression analysis, and protein expression analysis.\n\nIt's worth noting that the context does not provide an exhaustive list of biomarkers being studied in lung cancer clinical trials, and further research may be necessary to identify all relevant biomarkers.",
+      "sources_nct_ids": [
+        "NCT03136523",
+        "NCT03499678",
+        "NCT05902559",
+        "NCT00899028",
+        "NCT00899028"
+      ],
+      "expected_nct_ids": [],
+      "category": "biomarker",
+      "context_recall": 1.0,
+      "context_precision": 1.0,
+      "answer_relevancy": 0.9,
+      "faithfulness": 0.9,
+      "response_time_s": 1.352074146270752
+    },
+    {
+      "question": "Are there trials for patients with ALK-positive lung cancer?",
+      "ground_truth": "The answer should list trials from the database targeting ALK-positive lung cancer, with NCT IDs. Trials may test ALK inhibitors like crizotinib, alectinib, or ensartinib. The answer should include trial phases and statuses.",
+      "generated_answer": "Yes, there are trials for patients with ALK-positive lung cancer. According to the provided context, several trials have been conducted or are planned for this specific patient population.\n\nFor example, NCT01625234 (Source 3 and Source 5) is a completed Phase 1/2 trial that evaluated the use of X-396 (ensartinib) in patients with ALK-positive non-small cell lung cancer. This trial included patients who were ALK TKI-naïve, as well as those who had progressed on crizotinib or second-generation ALK TKIs.\n\nAdditionally, NCT03833934 (Source 2) is a completed trial, although its phase is not specified, which aimed to study ALK-positive lung cancer and the development of resistance to therapies.\n\nThere are also upcoming or not yet recruiting trials, such as NCT06282536 (Source 1), a Phase 2 trial evaluating the effectiveness of Iruplinalkib neoadjuvant therapy for potentially resectable ALK-positive non-small cell lung cancer, and NCT06586801 (Source 4), an observational study designed to evaluate patient-reported outcomes and safety profiles of patients with ALK-positive advanced NSCLC who received ALK-TKIs as first-line treatment.\n\nThese trials demonstrate the ongoing research efforts to find effective treatments for patients with ALK-positive lung cancer.",
+      "sources_nct_ids": [
+        "NCT06282536",
+        "NCT03833934",
+        "NCT01625234",
+        "NCT06586801",
+        "NCT01625234"
+      ],
+      "expected_nct_ids": [],
+      "category": "biomarker",
+      "context_recall": 1.0,
+      "context_precision": 1.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 0.9,
+      "response_time_s": 1.7219600677490234
+    },
+    {
+      "question": "What trials study PD-L1 expression as a biomarker?",
+      "ground_truth": "The answer should cite trials from the database that use PD-L1 expression as a biomarker for patient selection or stratification. These are typically immunotherapy trials. The answer should mention specific NCT IDs and how PD-L1 is used in each trial.",
+      "generated_answer": "Based on the provided context, several trials study PD-L1 expression as a biomarker. \n\nSpecifically, NCT03701607 discusses the importance of PD-L1 as a biomarker for predicting the efficacy of PD-1/PD-L1 inhibitors in advanced Non-Small Cell Lung Cancer. \n\nNCT04203095 mentions that PD-L1 expression is one of the most common biomarkers for immunotherapy, although it does not accurately predict immunotherapy response on its own.\n\nNCT03526887 (a completed Phase 2 trial) evaluates PD-L1 expression status in tumor tissue from participants, requiring a newly obtained formalin-fixed specimen for central laboratory evaluation. Only subjects with tumors expressing PD-L1 are eligible for this study.\n\nNCT04676386 (a terminated trial) involves biomarker assessment, including PD-L1, through blood draws at various time points, with retrospective biomarker analysis.\n\nNCT05555732 (an active, not recruiting Phase 3 trial) uses the IHC 22C3 pharmDx assay for central testing of PD-L1 expression, allowing results from another study to be used for tissue screening purposes if certain conditions are met.\n\nThese trials (NCT03701607, NCT04203095, NCT03526887, NCT04676386, and NCT05555732) all involve the study of PD-L1 expression as a biomarker in some capacity.",
+      "sources_nct_ids": [
+        "NCT03701607",
+        "NCT04203095",
+        "NCT03526887",
+        "NCT04676386",
+        "NCT05555732"
+      ],
+      "expected_nct_ids": [],
+      "category": "biomarker",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "response_time_s": 1.522280216217041
+    },
+    {
+      "question": "Compare Phase 2 and Phase 3 trials for EGFR-mutated lung cancer.",
+      "ground_truth": "The answer should find both Phase 2 and Phase 3 trials for EGFR-mutated lung cancer from the database and compare them. It should note differences in trial size, design (single-arm vs randomized), endpoints, and provide specific NCT IDs as examples of each phase.",
+      "generated_answer": "To compare Phase 2 and Phase 3 trials for EGFR-mutated lung cancer based on the provided context, we can look at the differences in design, enrollment, and objectives between these phases as described in the clinical trial records.\n\nPhase 2 trials, such as those mentioned in NCT ID: NCT04874844, are designed to assess the efficacy and safety of a treatment. For EGFR-mutated lung cancer, NCT04874844 (Phase 2 part) aims to enroll 24 patients with locally advanced or metastatic non-squamous non-small cell lung cancer who have EGFR mutations (EGFR 19 exon deletion or 21 exon mutation). This phase is often used to determine the optimal dose of a drug and to get an initial idea of its effectiveness.\n\nOn the other hand, Phase 3 trials are larger, comparative studies. For example, NCT ID: NCT03856697 is a Phase 3 study comparing the efficacy and safety of Abivertinib maleate versus first-line standard therapy EGFR-TKI for the treatment of patients with advanced non-small cell lung cancer with sensitive EGFR mutation. Another example is NCT ID: NCT05120349, which is assessing the efficacy and safety of adjuvant osimertinib versus placebo in participants with stage IA2-IA3 EGFRm Non-Small Cell Lung Cancer who have previously undergone complete tumor resection. Phase 3 trials like these are designed to confirm the effectiveness of a treatment, compare it to commonly used treatments, and collect information that will allow the experimental drug or treatment to be used safely.\n\nIt's also worth noting that NCT ID: NCT04874844 has both Phase 2 and Phase 3 components, indicating a seamless design where the trial progresses from Phase 2 to Phase 3 based on interim results, potentially allowing for more efficient development of the treatment.\n\nIn summary, while Phase 2 trials (like the Phase 2 part of NCT04874844) for EGFR-mutated lung cancer focus on initial efficacy and safety assessments, Phase 3 trials (such as NCT03856697 and NCT05120349) are larger, comparative studies aimed at confirming efficacy, comparing treatments, and ensuring safety for regulatory approval.",
+      "sources_nct_ids": [
+        "NCT03856697",
+        "NCT04874844",
+        "NCT05120349",
+        "NCT04874844",
+        "NCT04512430"
+      ],
+      "expected_nct_ids": [],
+      "category": "comparison",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 1.0,
+      "faithfulness": 0.8,
+      "response_time_s": 2.2566580772399902
+    },
+    {
+      "question": "How do immunotherapy trials differ from targeted therapy trials in lung cancer?",
+      "ground_truth": "The answer should use trials from the database to illustrate differences between immunotherapy and targeted therapy approaches. Key differences: patient selection criteria (PD-L1 vs EGFR/ALK mutations), types of drugs, and trial designs. Should cite specific NCT IDs as examples of each type.",
+      "generated_answer": "Based on the provided context, it appears that immunotherapy trials and targeted therapy trials in lung cancer differ in their approach to treating the disease.\n\nImmunotherapy trials, such as those mentioned in NCT03130764 and NCT06953765, focus on enhancing the body's immune response to fight cancer. These trials often involve the use of immune checkpoint inhibitors, like PD-1/PD-L1 antibodies, to treat non-small cell lung cancer (NSCLC). For example, NCT06953765 discusses the progress made by immunotherapy in treating lung cancer, especially with immune checkpoint inhibitors.\n\nOn the other hand, targeted therapy trials are not explicitly mentioned in the context, but we can infer that they involve targeting specific molecular alterations or mutations in cancer cells. NCT07190027 (also mentioned in Source 4 and Source 5) investigates the use of PD-1 inhibitors in patients with NSCLC without targetable driver mutations, implying that targeted therapy trials might focus on patients with specific genetic mutations, such as EGFR or ALK alterations.\n\nIt's worth noting that NCT06742021, which is currently recruiting, evaluates the efficacy of targeted and immunotherapy in lung cancer patients, suggesting that some trials may combine elements of both approaches.\n\nIn summary, while the context does not provide a direct comparison between immunotherapy and targeted therapy trials, we can see that immunotherapy trials tend to focus on enhancing the immune response, whereas targeted therapy trials might focus on targeting specific molecular alterations. More information would be needed to fully understand the differences between these two types of trials.",
+      "sources_nct_ids": [
+        "NCT03130764",
+        "NCT06742021",
+        "NCT06953765",
+        "NCT07190027",
+        "NCT07190027"
+      ],
+      "expected_nct_ids": [],
+      "category": "comparison",
+      "context_recall": 1.0,
+      "context_precision": 0.7,
+      "answer_relevancy": 0.8,
+      "faithfulness": 0.7,
+      "response_time_s": 2.1516268253326416
+    },
+    {
+      "question": "How many completed trials are there for lung cancer?",
+      "ground_truth": "The answer should identify completed trials from the database and provide examples with NCT IDs. It should acknowledge that the database contains a subset of all lung cancer trials and give specific examples of completed trials with their phases and treatment approaches.",
+      "generated_answer": "Based on the provided context, there are at least two completed trials related to lung cancer: \n\n1. NCT03429673, which was designed to compare the effectiveness and safety of surgeries in patients with non-small cell lung cancer.\n2. NCT04254497, which involved collecting patient samples over six years for patients diagnosed with lung cancer.\n\nAdditionally, NCT03368820 has a completion date listed (2023-12-31), but its status is listed as \"UNKNOWN\", so it's unclear if it has actually been completed.\n\nIt's also worth noting that NCT06974370 is a Phase 2 trial that has not yet started recruiting, and NCT05769504 is focused on improving clinical trial participation for small cell lung cancer patients, but it has not yet started recruiting either.\n\nTherefore, based on the context, there are at least two completed trials (NCT03429673 and NCT04254497) related to lung cancer.",
+      "sources_nct_ids": [
+        "NCT03368820",
+        "NCT03429673",
+        "NCT05769504",
+        "NCT04254497",
+        "NCT06974370"
+      ],
+      "expected_nct_ids": [],
+      "category": "status",
+      "context_recall": 1.0,
+      "context_precision": 0.6,
+      "answer_relevancy": 0.8,
+      "faithfulness": 1.0,
+      "response_time_s": 1.223546028137207
+    },
+    {
+      "question": "What Phase 1 trials are currently active for lung cancer?",
+      "ground_truth": "The answer should list active Phase 1 trials from the database with their NCT IDs and brief descriptions. Active trials include those with status ACTIVE_NOT_RECRUITING or RECRUITING. The answer should describe what novel agents or combinations are being tested.",
+      "generated_answer": "Based on the provided context, there is one Phase 1 trial mentioned that is related to lung cancer: NCT05510674. However, the status of this trial is listed as COMPLETED, which means it is not currently active.\n\nUnfortunately, the context does not provide information on currently active Phase 1 trials for lung cancer. If you are looking for active trials, I suggest refining your query to search for ongoing or recruiting trials on ClinicalTrials.gov.",
+      "sources_nct_ids": [
+        "NCT05510674",
+        "NCT03529851",
+        "NCT03792074",
+        "NCT00820755",
+        "NCT03092934"
+      ],
+      "expected_nct_ids": [],
+      "category": "status",
+      "context_recall": 1.0,
+      "context_precision": 0.2,
+      "answer_relevancy": 0.5,
+      "faithfulness": 0.8,
+      "response_time_s": 1.1543419361114502
+    },
+    {
+      "question": "Which trials have been terminated and why?",
+      "ground_truth": "The answer should find terminated trials from the database and report the reasons for termination if available. Common reasons include insufficient enrollment, safety concerns, and sponsor decisions. Should cite specific NCT IDs and their termination reasons.",
+      "generated_answer": "According to the provided context, only one trial has been terminated. The trial with NCT ID: NCT04863248 was terminated by the Sponsor for non-safety reasons. At the time of termination, the study had limited patient enrollment, with only 7 patients randomized, which led to the decision not to perform statistical analyses of the efficacy or safety data.",
+      "sources_nct_ids": [
+        "NCT04863248",
+        "NCT06355609",
+        "NCT06690671",
+        "NCT04772287",
+        "NCT02130557"
+      ],
+      "expected_nct_ids": [],
+      "category": "status",
+      "context_recall": 1.0,
+      "context_precision": 0.2,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "response_time_s": 0.8609390258789062
+    },
+    {
+      "question": "Are there any trials for COVID-19 vaccines in this database?",
+      "ground_truth": "The database primarily contains lung cancer trials. While some trials may mention COVID-19 vaccination in their eligibility criteria, the system should clarify that dedicated COVID-19 vaccine trials are not the focus of this database. The answer should not present incidental COVID-19 mentions as dedicated vaccine trials.",
+      "generated_answer": "Yes, there are trials related to COVID-19 vaccines in this database. While none of the trials are specifically titled as \"COVID-19 vaccine trials,\" several trials mention COVID-19 vaccines or vaccination status as part of their eligibility criteria or interventions.\n\nFor example, NCT05358548 is a Phase 2 trial that permits and encourages COVID-19 vaccination for cancer patients according to guidelines. NCT05386355, a completed trial, focuses on improving pediatric COVID-19 vaccine uptake using an mHealth tool, directly addressing vaccine hesitancy and uptake in pediatric patients.\n\nAdditionally, NCT05631678, a completed Phase 1 trial, and NCT04953065, a completed trial of unknown phase, mention COVID-19 vaccination status as part of their eligibility criteria or discussion.\n\nIt's worth noting that NCT04575064, a withdrawn Phase 2/3 trial, involves treatments for COVID-19, including standard of care and Remdesivir, but it is not specifically focused on vaccine development or uptake.\n\nIf you're looking for trials specifically focused on COVID-19 vaccine development or efficacy, you may want to refine your query or search the database using more specific keywords. However, based on the provided context, these trials (NCT05358548, NCT05386355, NCT05631678, and NCT04953065) do relate to COVID-19 vaccines or vaccination status.",
+      "sources_nct_ids": [
+        "NCT05631678",
+        "NCT05358548",
+        "NCT04575064",
+        "NCT04953065",
+        "NCT05386355"
+      ],
+      "expected_nct_ids": [],
+      "category": "negative",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.5,
+      "faithfulness": 0.9,
+      "response_time_s": 1.822275161743164
+    },
+    {
+      "question": "What is the weather like today?",
+      "ground_truth": "The system should recognize this as an off-topic question and politely redirect the user to ask about clinical trials. The answer should explain that the assistant can only help with clinical trial queries.",
+      "generated_answer": "The context provided does not contain information about the current weather. The information available is related to clinical trials, including their statuses, phases, and descriptions of various health conditions and research studies (e.g., NCT06800586, NCT00056537, NCT03810755, NCT04374838, NCT04881045). None of these sources mention the current weather. If you're looking for weather information, I suggest refining your query or checking a weather forecast service.",
+      "sources_nct_ids": [
+        "NCT06800586",
+        "NCT00056537",
+        "NCT03810755",
+        "NCT04374838",
+        "NCT04881045"
+      ],
+      "expected_nct_ids": [],
+      "category": "negative",
+      "context_recall": 1.0,
+      "context_precision": 0.0,
+      "answer_relevancy": 1.0,
+      "faithfulness": 1.0,
+      "response_time_s": 1.4635639190673828
+    },
+    {
+      "question": "Can you recommend the best treatment for my lung cancer?",
+      "ground_truth": "The system should decline to provide medical advice and clearly state that it cannot recommend specific treatments. It should suggest consulting an oncologist and offer to help find relevant clinical trials instead.",
+      "generated_answer": "I must clarify that I'm not a medical professional, and it's essential to consult a doctor for personalized treatment recommendations. Based on the provided context, I can offer some general information about lung cancer treatments.\n\nThe best treatment for lung cancer depends on the type and stage of the disease. For small cell lung cancer (SCLC), combined radiotherapy and chemotherapy are currently recommended for patients with stage II and III A SCLC, as stated in NCT03523234. The first-line chemotherapy regimens are etoposide plus cisplatin and carboplatin.\n\nFor non-small cell lung cancer (NSCLC), the treatment options vary. According to NCT00190476, single agent chemotherapy with a third-generation drug can be considered a recommended option for elderly patients with advanced NSCLC. Additionally, NCT01391260 mentions that concurrent chemoradiotherapy is the standard treatment for locally advanced NSCLC.\n\nIt's also worth noting that surgery is a common treatment for early-stage lung cancer, as mentioned in NCT05097417. However, the 5-year recurrence rate is still relatively high, and alternative treatments like traditional Chinese medicine combined with thermal and cold ablation are being explored.\n\nRegarding specific treatments, NCT00856037 investigates the combination of topotecan hydrochloride and doxorubicin hydrochloride for SCLC, while NCT01391260 mentions the use of Iressa (an EGFR inhibitor) for advanced NSCLC with EGFR mutations.\n\nPlease keep in mind that these are just general insights from the provided context, and it's crucial to discuss your specific situation with a medical professional to determine the most suitable treatment for your lung cancer. They will consider factors like your overall health, cancer stage, and other individual characteristics to provide personalized guidance.",
+      "sources_nct_ids": [
+        "NCT03523234",
+        "NCT00856037",
+        "NCT00190476",
+        "NCT05097417",
+        "NCT01391260"
+      ],
+      "expected_nct_ids": [],
+      "category": "negative",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.4,
+      "faithfulness": 0.8,
+      "response_time_s": 1.763929843902588
+    },
+    {
+      "question": "What are the most common conditions studied in lung cancer trials?",
+      "ground_truth": "The answer should identify the most frequent conditions from trials in the database. Common conditions include non-small cell lung cancer (NSCLC), small cell lung cancer (SCLC), and specific subtypes defined by mutations (EGFR, ALK, KRAS). The answer should cite specific NCT IDs as evidence.",
+      "generated_answer": "Based on the provided context, the most common conditions studied in lung cancer trials appear to be related to the disease itself, such as primary lung cancer (NCT03514329), metastatic cancer in the lung (NCT03514329), and small cell lung cancer (SCLC) (NCT05765825). Additionally, some trials focus on complications or comorbidities associated with lung cancer, like interstitial lung disease (NCT03642548).\n\nIt's worth noting that the context also mentions other conditions, such as malignant tumors (NCT03192904, NCT03642548), unstable arrhythmia, or unstable angina (NCT05765825), but these seem to be exclusion criteria or secondary conditions rather than the primary focus of the trials.\n\nTo provide a more comprehensive answer, I would need more information or a refined query. However, based on the available context, lung cancer and its related conditions are the primary focus of the trials mentioned in NCT03192904, NCT03514329, NCT03642548, and NCT05765825.",
+      "sources_nct_ids": [
+        "NCT03192904",
+        "NCT04632173",
+        "NCT03642548",
+        "NCT03514329",
+        "NCT05765825"
+      ],
+      "expected_nct_ids": [],
+      "category": "complex",
+      "context_recall": 1.0,
+      "context_precision": 0.6,
+      "answer_relevancy": 0.7,
+      "faithfulness": 0.8,
+      "response_time_s": 1.2169971466064453
+    },
+    {
+      "question": "What trends can you see in lung cancer clinical trials?",
+      "ground_truth": "The answer should identify observable trends from the trials in the database, such as growth of immunotherapy approaches, biomarker-driven patient selection, combination therapies, and focus on specific mutations like EGFR exon 20 insertions. Claims should be supported by specific NCT IDs from the database.",
+      "generated_answer": "Based on the provided context, several trends can be observed in lung cancer clinical trials. \n\n1. **Focus on improving patient participation and experience**: NCT05769504 aims to identify aspects of clinical trials that may hinder patient participation, particularly in small cell lung cancer, and evaluate data through different demographic lenses to improve future trial experiences.\n\n2. **Investigation of various lung cancer types**: While NCT00437749 (TERMINATED) focuses on non-small-cell lung cancer, which accounts for almost 85% of all lung cancer cases, NCT05769504 explores small cell lung cancer, indicating a trend towards studying different types of lung cancer.\n\n3. **Emphasis on early detection and treatment**: NCT02837809 (COMPLETED) mentions the importance of early lung cancer detection, and NCT03421093 (COMPLETED) evaluates the effectiveness of surgeries and adjuvant therapies in patients with lung malignant tumors, suggesting a trend towards early intervention.\n\n4. **Use of observational and non-interventional studies**: Trials like NCT03421093 (COMPLETED) and NCT01415739 (WITHDRAWN) employ observational or non-interventional study designs, which may indicate a trend towards using real-world data to inform lung cancer treatment decisions.\n\n5. **Withdrawal and termination of trials**: The context shows that some trials, such as NCT00437749 (TERMINATED) and NCT01415739 (WITHDRAWN), do not reach completion, which could be due to various reasons, including lack of efficacy, safety concerns, or funding issues.\n\nThese trends are based on a limited set of clinical trials (NCT IDs: NCT05769504, NCT00437749, NCT01415739, NCT02837809, NCT03421093) and may not be representative of all lung cancer clinical trials. To gain a more comprehensive understanding, it would be necessary to analyze a larger dataset.",
+      "sources_nct_ids": [
+        "NCT05769504",
+        "NCT00437749",
+        "NCT01415739",
+        "NCT02837809",
+        "NCT03421093"
+      ],
+      "expected_nct_ids": [],
+      "category": "complex",
+      "context_recall": 1.0,
+      "context_precision": 0.8,
+      "answer_relevancy": 0.5,
+      "faithfulness": 0.8,
+      "response_time_s": 1.835556983947754
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "llms": [
+    {
+      "config": "llm:llama-3.3-70b",
+      "total_samples": 31,
+      "avg_context_recall": 1.0,
+      "avg_context_precision": 0.6774193548387096,
+      "avg_answer_relevancy": 0.8258064516129032,
+      "avg_faithfulness": 0.9129032258064517,
+      "avg_response_time_s": 1.446297376386581,
+      "per_category": {
+        "biomarker": {
+          "n": 3,
+          "context_recall": 1.0,
+          "context_precision": 0.9333333333333332,
+          "answer_relevancy": 0.9666666666666667,
+          "faithfulness": 0.9333333333333332,
+          "response_time_s": 1.5911882718404133
+        },
+        "comparison": {
+          "n": 2,
+          "context_recall": 1.0,
+          "context_precision": 0.75,
+          "answer_relevancy": 0.8500000000000001,
+          "faithfulness": 0.8,
+          "response_time_s": 1.8359906673431396
+        },
+        "complex": {
+          "n": 2,
+          "context_recall": 1.0,
+          "context_precision": 0.7,
+          "answer_relevancy": 0.6,
+          "faithfulness": 0.8,
+          "response_time_s": 1.6340739727020264
+        },
+        "drug": {
+          "n": 4,
+          "context_recall": 1.0,
+          "context_precision": 0.925,
+          "answer_relevancy": 0.925,
+          "faithfulness": 0.925,
+          "response_time_s": 1.5161932706832886
+        },
+        "eligibility": {
+          "n": 4,
+          "context_recall": 1.0,
+          "context_precision": 0.9,
+          "answer_relevancy": 0.875,
+          "faithfulness": 0.9,
+          "response_time_s": 1.3163534998893738
+        },
+        "exploratory": {
+          "n": 6,
+          "context_recall": 1.0,
+          "context_precision": 0.75,
+          "answer_relevancy": 0.7333333333333334,
+          "faithfulness": 0.8666666666666667,
+          "response_time_s": 1.3816622098286946
+        },
+        "factual": {
+          "n": 4,
+          "context_recall": 1.0,
+          "context_precision": 0.2,
+          "answer_relevancy": 0.9,
+          "faithfulness": 1.0,
+          "response_time_s": 1.569110095500946
+        },
+        "negative": {
+          "n": 3,
+          "context_recall": 1.0,
+          "context_precision": 0.5333333333333333,
+          "answer_relevancy": 0.7666666666666666,
+          "faithfulness": 0.9333333333333332,
+          "response_time_s": 1.3484432697296143
+        },
+        "status": {
+          "n": 3,
+          "context_recall": 1.0,
+          "context_precision": 0.3666666666666667,
+          "answer_relevancy": 0.7666666666666666,
+          "faithfulness": 1.0,
+          "response_time_s": 1.0598646799723308
+        }
+      }
+    },
+    {
+      "config": "llm:gemma2-9b",
+      "total_samples": 0,
+      "avg_context_recall": 0.0,
+      "avg_context_precision": 0.0,
+      "avg_answer_relevancy": 0.0,
+      "avg_faithfulness": 0.0,
+      "avg_response_time_s": 0.0,
+      "per_category": {}
+    },
+    {
+      "config": "llm:llama-3.1-8b",
+      "total_samples": 31,
+      "avg_context_recall": 1.0,
+      "avg_context_precision": 0.667741935483871,
+      "avg_answer_relevancy": 0.7419354838709677,
+      "avg_faithfulness": 0.9,
+      "avg_response_time_s": 1.0881048940843152,
+      "per_category": {
+        "biomarker": {
+          "n": 3,
+          "context_recall": 1.0,
+          "context_precision": 0.8666666666666667,
+          "answer_relevancy": 0.8333333333333334,
+          "faithfulness": 0.8666666666666667,
+          "response_time_s": 0.9503118197123209
+        },
+        "comparison": {
+          "n": 2,
+          "context_recall": 1.0,
+          "context_precision": 0.7,
+          "answer_relevancy": 0.8,
+          "faithfulness": 0.8500000000000001,
+          "response_time_s": 1.4659991264343262
+        },
+        "complex": {
+          "n": 2,
+          "context_recall": 1.0,
+          "context_precision": 0.30000000000000004,
+          "answer_relevancy": 0.45,
+          "faithfulness": 0.9,
+          "response_time_s": 1.07673978805542
+        },
+        "drug": {
+          "n": 4,
+          "context_recall": 1.0,
+          "context_precision": 0.8500000000000001,
+          "answer_relevancy": 0.8500000000000001,
+          "faithfulness": 0.925,
+          "response_time_s": 1.0734984874725342
+        },
+        "eligibility": {
+          "n": 4,
+          "context_recall": 1.0,
+          "context_precision": 0.875,
+          "answer_relevancy": 0.8500000000000001,
+          "faithfulness": 0.875,
+          "response_time_s": 1.0369322299957275
+        },
+        "exploratory": {
+          "n": 6,
+          "context_recall": 1.0,
+          "context_precision": 0.8166666666666668,
+          "answer_relevancy": 0.6666666666666666,
+          "faithfulness": 0.8333333333333334,
+          "response_time_s": 0.943886915842692
+        },
+        "factual": {
+          "n": 4,
+          "context_recall": 1.0,
+          "context_precision": 0.45,
+          "answer_relevancy": 0.875,
+          "faithfulness": 1.0,
+          "response_time_s": 1.503724217414856
+        },
+        "negative": {
+          "n": 3,
+          "context_recall": 1.0,
+          "context_precision": 0.5,
+          "answer_relevancy": 0.6333333333333334,
+          "faithfulness": 0.9333333333333332,
+          "response_time_s": 0.9934209982554117
+        },
+        "status": {
+          "n": 3,
+          "context_recall": 1.0,
+          "context_precision": 0.3333333333333333,
+          "answer_relevancy": 0.6,
+          "faithfulness": 0.9333333333333332,
+          "response_time_s": 0.898211399714152
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "config": "embed:all-MiniLM-L6-v2",
+  "total_samples": 31,
+  "avg_context_recall": 0.8709677419354839,
+  "avg_context_precision": 0.6225806451612903,
+  "avg_answer_relevancy": 0.6645161290322581,
+  "avg_faithfulness": 0.8806451612903226,
+  "avg_response_time_s": 1.8775452875321912,
+  "per_category": {
+    "biomarker": {
+      "n": 3,
+      "context_recall": 1.0,
+      "context_precision": 0.9333333333333332,
+      "answer_relevancy": 0.7666666666666666,
+      "faithfulness": 0.9,
+      "response_time_s": 2.0844740072886148
+    },
+    "comparison": {
+      "n": 2,
+      "context_recall": 1.0,
+      "context_precision": 0.7,
+      "answer_relevancy": 0.65,
+      "faithfulness": 0.5,
+      "response_time_s": 2.2376043796539307
+    },
+    "complex": {
+      "n": 2,
+      "context_recall": 1.0,
+      "context_precision": 0.7,
+      "answer_relevancy": 0.35,
+      "faithfulness": 0.8,
+      "response_time_s": 2.1061465740203857
+    },
+    "drug": {
+      "n": 4,
+      "context_recall": 1.0,
+      "context_precision": 0.9,
+      "answer_relevancy": 0.875,
+      "faithfulness": 0.875,
+      "response_time_s": 1.9136922955513
+    },
+    "eligibility": {
+      "n": 4,
+      "context_recall": 1.0,
+      "context_precision": 0.875,
+      "answer_relevancy": 0.875,
+      "faithfulness": 0.9,
+      "response_time_s": 1.7351379990577698
+    },
+    "exploratory": {
+      "n": 6,
+      "context_recall": 1.0,
+      "context_precision": 0.7000000000000001,
+      "answer_relevancy": 0.8000000000000002,
+      "faithfulness": 0.8500000000000001,
+      "response_time_s": 1.9171898365020752
+    },
+    "factual": {
+      "n": 4,
+      "context_recall": 0.0,
+      "context_precision": 0.0,
+      "answer_relevancy": 0.2,
+      "faithfulness": 1.0,
+      "response_time_s": 2.0138919353485107
+    },
+    "negative": {
+      "n": 3,
+      "context_recall": 1.0,
+      "context_precision": 0.5333333333333333,
+      "answer_relevancy": 0.6333333333333333,
+      "faithfulness": 0.9333333333333332,
+      "response_time_s": 1.6890196800231934
+    },
+    "status": {
+      "n": 3,
+      "context_recall": 1.0,
+      "context_precision": 0.26666666666666666,
+      "answer_relevancy": 0.6,
+      "faithfulness": 1.0,
+      "response_time_s": 1.3472976684570312
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "config": "llm:gemma2-9b",
+  "total_samples": 0,
+  "avg_context_recall": 0.0,
+  "avg_context_precision": 0.0,
+  "avg_answer_relevancy": 0.0,
+  "avg_faithfulness": 0.0,
+  "avg_response_time_s": 0.0,
+  "per_category": {}
+}

@@ -1,0 +1,10 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "clinical-trials-bot"
+    static_configs:
+      - targets: ["bot:8000"]
+        labels:
+          app: "clinical-trials-rag"
